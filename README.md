@@ -58,9 +58,9 @@ InAmigos-NGO/
 │
 └── images/
     ├── hero.jpg
-    ├── education.jpg
-    ├── plantation.jpg
-    └── donation.jpg
+    ├── udaan.jpg
+    ├── jeev.jpg
+    └── bachpanshala.jpg
 ```
 
 ---
